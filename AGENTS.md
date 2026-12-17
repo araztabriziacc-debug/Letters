@@ -6,7 +6,7 @@
 
 - مخزن: `github.com/araztabriziacc-debug/Letters` (شاخهٔ پیش‌فرض `main`)
 - کاربرد: پروژهٔ Letters — دامنهٔ دقیق کسب‌وکار را مالک تکمیل می‌کند.
-- ریموت‌ها: `origin` (GitHub) و `central` (سرور گیت داخلی `ssh://root@94.182.172.97/srv/git/Letters.git`) — هر دو باید همیشه هم‌راستا باشند.
+- ریموت‌ها: `origin` (GitHub) و `central` (سرور گیت داخلی `ssh://root@62.60.203.211/srv/git/Letters.git`) — هر دو باید همیشه هم‌راستا باشند.
 
 ## شروع session (قبل از هر کاری)
 
